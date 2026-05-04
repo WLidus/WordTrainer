@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Procvičování slovíček</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="practice" aria-labelledby="page-title">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">WordTrainer</p>
+            <h1 id="page-title">Najdi dvojice slovíček</h1>
+            <div class="group-hint" aria-label="Popis skupin slovíček">
+              <p>Tlačítka 1, 2 běžná slovíčka pro úplné začátečníky</p>
+              <p>Tlačítka 3 až 10 číslovky</p>
+              <p>Tlačítka 11 až 20 1000 nejčastěji používaných slov</p>
+            </div>
+          </div>
+          <div class="top-actions">
+            <button class="text-button" id="toggle-editor" type="button">Slovník</button>
+            <button class="icon-button" id="restart" type="button" aria-label="Další desítka slov" title="Další desítka slov">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+                <path d="M21 3v6h-6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="language-controls">
+          <label>
+            <span>Z jazyka</span>
+            <select id="language-a"></select>
+          </label>
+          <label>
+            <span>Do jazyka</span>
+            <select id="language-b"></select>
+          </label>
+        </div>
+
+        <div class="group-controls" id="group-controls" aria-label="Skupiny slovíček"></div>
+
+        <section class="dictionary-editor" id="dictionary-editor" hidden>
+          <div class="editor-toolbar">
+            <strong id="editor-title">Slovník</strong>
+            <div>
+              <button class="text-button" id="add-word" type="button">Přidat</button>
+              <button class="text-button primary" id="save-dictionary" type="button">Uložit</button>
+              <button class="icon-button compact" id="close-editor" type="button" aria-label="Zavřít slovník" title="Zavřít slovník">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="editor-grid" id="dictionary-rows"></div>
+        </section>
+
+        <div class="board" id="board" aria-label="Kartičky se slovíčky"></div>
+
+        <p class="complete" id="complete" hidden>Hotovo. Další zamíchání přinese novou desítku.</p>
+
+        <p class="credit">Created with assistance of AI (Codex)</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
